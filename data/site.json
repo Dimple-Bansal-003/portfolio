@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "title": "Dimple Bansal — Software Engineer & AI Systems Architect",
+    "description": "Portfolio of Dimple Bansal — Software Engineer, Backend & Full-Stack Developer, and M.Sc. IT student at Dhirubhai Ambani University building reliable backends and AI systems.",
+    "url": "https://github.com/Dimple-Bansal-003"
+  },
+  "topBar": {
+    "skipToResumeLabel": "Resume",
+    "resumeUrl": "",
+    "brandLabel": "Dimple Bansal",
+    "locationLabel": "M.Sc. IT @ DAU · Gandhinagar"
+  },
+  "hero": {
+    "eyebrow": "Celestial Horizon · Portfolio",
+    "headline": "Architecting reliable backends",
+    "headlineAccent": "and intelligent systems.",
+    "roles": [
+      "Software Engineer · Backend & Full-Stack",
+      "AI & Machine Learning Systems Builder",
+      "M.Sc. IT at Dhirubhai Ambani University"
+    ],
+    "primaryButton": "Explore Projects",
+    "secondaryButton": "View Resume",
+    "studioImage": "/images/studio-hero.jpg",
+    "portraitImage": "/images/architect-portrait.jpg"
+  },
+  "githubAutoSync": {
+    "username": "Dimple-Bansal-003",
+    "enabled": true,
+    "sectionTitle": "Latest on GitHub",
+    "emptyState": "Push a public repository on GitHub to populate this stream automatically."
+  },
+  "footer": {
+    "note": "",
+    "phase2Badge": ""
+  }
+}

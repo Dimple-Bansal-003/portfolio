@@ -1,0 +1,143 @@
+{
+  "name": "Dimple Bansal",
+  "positioning": [
+    "Software Engineer",
+    "Backend Developer",
+    "Full-Stack Developer",
+    "AI & ML Enthusiast",
+    "M.Sc. IT Student"
+  ],
+  "intro": "I am an M.Sc. Information Technology student at Dhirubhai Ambani University (formerly DA-IICT), focused on backend engineering, full-stack applications, and applied AI engineering. I design systems where clear software architecture meets modern generative AI and machine learning.",
+  "aboutPillars": [
+    {
+      "id": "backend",
+      "title": "Backend & Data Architecture",
+      "accent": "amber",
+      "summary": "Building structured server-side services, RESTful integrations, and relational schemas across Java, Spring Boot, Python, FastAPI, PostgreSQL, and MySQL.",
+      "stack": ["Java", "Spring Boot", "Python", "FastAPI", "PostgreSQL", "MySQL"]
+    },
+    {
+      "id": "ai",
+      "title": "AI, RAG & Agentic Loops",
+      "accent": "teal",
+      "summary": "Engineering multi-tool LangGraph agents, LangChain structured extraction chains, and ML regression pipelines—understanding every step from direct LLM API calls to stateful orchestration.",
+      "stack": ["LangGraph", "LangChain", "RAG", "Gemini API", "Claude API", "Scikit-Learn"]
+    },
+    {
+      "id": "fullstack",
+      "title": "Full-Stack & Product Craft",
+      "accent": "amber",
+      "summary": "Translating backend logic into clean, responsive interfaces with React, TypeScript, and deterministic client workflows built for real usability.",
+      "stack": ["React.js", "TypeScript", "JavaScript", "HTML / CSS", "Git", "Vercel"]
+    }
+  ],
+  "education": {
+    "current": {
+      "degree": "M.Sc. Information Technology",
+      "institution": "Dhirubhai Ambani University (formerly DA-IICT)",
+      "location": "Gandhinagar, Gujarat",
+      "period": "2026 – Present"
+    },
+    "previous": {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Somlalit Institute of Computer Application (Gujarat University)",
+      "location": "Ahmedabad, Gujarat",
+      "period": "Undergraduate"
+    },
+    "school12": {
+      "degree": "Class 12 (CBSE)",
+      "institution": "The New Tulip International School",
+      "location": "Ahmedabad, Gujarat",
+      "period": "2021",
+      "score": "92.8%"
+    },
+    "school10": {
+      "degree": "Secondary Education Examination (Nepal Board)",
+      "institution": "Nepal Board",
+      "location": "Siddharthnagar, Nepal",
+      "period": "2018",
+      "score": "92%"
+    }
+  },
+  "direction": "Software engineering, backend & full-stack development, generative AI, agents, and RAG systems",
+  "skills": [
+    {
+      "tier": "Backend & Databases",
+      "tag": "core",
+      "description": "Server-side frameworks, API development, relational database design, and version control.",
+      "items": [
+        "Java",
+        "Spring",
+        "Spring Boot",
+        "Python",
+        "FastAPI",
+        "SQL",
+        "PostgreSQL",
+        "MySQL",
+        "Relational Database Design",
+        "Git"
+      ]
+    },
+    {
+      "tier": "AI, ML & Agentic Systems",
+      "tag": "ai",
+      "description": "Generative AI integrations, stateful agent workflows, document parsing, and machine learning pipelines.",
+      "items": [
+        "Gemini API",
+        "Claude API",
+        "LangGraph",
+        "LangChain",
+        "RAG",
+        "Generative AI",
+        "Prompt Engineering",
+        "Scikit-Learn",
+        "Pandas",
+        "TensorFlow",
+        "Streamlit",
+        "Deep Learning"
+      ]
+    },
+    {
+      "tier": "Frontend & Languages",
+      "tag": "base",
+      "description": "User interface frameworks and foundational systems programming.",
+      "items": [
+        "React.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "C++"
+      ]
+    },
+    {
+      "tier": "Emerging Frontiers",
+      "tag": "frontier",
+      "description": "Modern agent protocols and tooling standards I am actively learning.",
+      "items": [
+        "Model Context Protocol (MCP)",
+        "Agentic AI",
+        "Agent Supply Chain"
+      ]
+    },
+    {
+      "tier": "CS Coursework & Tooling",
+      "tag": "env",
+      "description": "Core computer science fundamentals and development environments.",
+      "items": [
+        "Data Structures & Algorithms",
+        "DBMS",
+        "Object-Oriented Programming",
+        "Machine Learning",
+        "VS Code",
+        "Jupyter",
+        "Vercel"
+      ]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/Dimple-Bansal-003",
+    "linkedin": "https://www.linkedin.com/in/dimple-369-bansal/",
+    "email": "dimple03bansal@gmail.com"
+  }
+}

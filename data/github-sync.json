@@ -1,0 +1,78 @@
+{
+  "username": "Dimple-Bansal-003",
+  "lastSyncedAt": "2026-12-24T14:36:18.054Z",
+  "repos": [
+    {
+      "name": "Plannr",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/Plannr",
+      "homepage": "https://plannr-pi.vercel.app",
+      "description": null,
+      "language": "TypeScript",
+      "topics": [],
+      "updatedAt": "2026-09-16T11:14:09Z"
+    },
+    {
+      "name": "ai-agent-lab",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/ai-agent-lab",
+      "homepage": null,
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2026-09-11T09:56:12Z"
+    },
+    {
+      "name": "Resume-Parser-Using-Langchain",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/Resume-Parser-Using-Langchain",
+      "homepage": null,
+      "description": "A smart resume parser built with LangChain and Google Gemini AI that extracts key information from resumes (PDF, DOCX, TXT) and presents it in structured JSON format. Perfect for HR automation, recruiting tools, or personal projects.",
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2025-12-02T16:43:26Z"
+    },
+    {
+      "name": "Simple-LLm-teXt-GeneraTor",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/Simple-LLm-teXt-GeneraTor",
+      "homepage": null,
+      "description": "A simple text generator powered by Large Language Models (LLMs) to create AI-generated content from user prompts.",
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2025-12-02T15:52:29Z"
+    },
+    {
+      "name": "Diet-Recommendation-System-Using-Google-GenerativeAi",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/Diet-Recommendation-System-Using-Google-GenerativeAi",
+      "homepage": null,
+      "description": "Takes user inputs such as age, goals, medical conditions, preferences, and generates personalized meal plans, calorie breakdowns, and nutritional guidance using LLM-powered reasoning.",
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2025-12-02T15:06:03Z"
+    },
+    {
+      "name": "tips-prediction-project",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/tips-prediction-project",
+      "homepage": null,
+      "description": "End-to-end machine learning project built in Google Colab to predict waiter tips from restaurant bill data. Includes data exploration, feature engineering, and regression modeling for accurate tip estimation.",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "updatedAt": "2025-10-23T16:54:52Z"
+    },
+    {
+      "name": "Deep-Learning",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/Deep-Learning",
+      "homepage": null,
+      "description": "All codes related to my deep_learning ",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "updatedAt": "2025-09-14T05:10:03Z"
+    },
+    {
+      "name": "expense-tracker",
+      "htmlUrl": "https://github.com/Dimple-Bansal-003/expense-tracker",
+      "homepage": null,
+      "description": "Track, Visualize, and Predict Your Expenses with AI-Powered Insights!",
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2025-08-31T06:37:16Z"
+    }
+  ]
+}

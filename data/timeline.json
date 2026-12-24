@@ -1,0 +1,47 @@
+[
+  {
+    "id": "see-2018",
+    "chapter": "Chapter 01",
+    "period": "2018",
+    "title": "Secondary Education Examination (Nepal Board)",
+    "subtitle": "Siddharthnagar, Nepal · 92%",
+    "description": "Completed secondary schooling in Siddharthnagar, Nepal with 92%, establishing strong mathematical and analytical habits.",
+    "tags": ["Nepal Board", "92%"]
+  },
+  {
+    "id": "cbse-2021",
+    "chapter": "Chapter 02",
+    "period": "2021",
+    "title": "Class 12 (CBSE) — The New Tulip International School",
+    "subtitle": "Ahmedabad, Gujarat · 92.8%",
+    "description": "Completed higher secondary studies under CBSE in Ahmedabad with 92.8%.",
+    "tags": ["CBSE", "92.8%", "Ahmedabad"]
+  },
+  {
+    "id": "bca-somlalit",
+    "chapter": "Chapter 03",
+    "period": "Undergraduate",
+    "title": "BCA — Somlalit Institute of Computer Application",
+    "subtitle": "Gujarat University",
+    "description": "Earned my Bachelor of Computer Applications, building core foundations in Java, C++, SQL, database design, and web fundamentals (HTML, CSS, JavaScript).",
+    "tags": ["BCA", "Java", "SQL", "Web Basics"]
+  },
+  {
+    "id": "programs-2025",
+    "chapter": "Chapter 04",
+    "period": "2025",
+    "title": "Enterprise Simulations, Cloud AI & Leadership",
+    "subtitle": "JPMorgan Chase Forage · McKinsey Forward · OCI · Kaggle",
+    "description": "Worked with a Java financial backend repository in JPMorgan Chase's Forage simulation, participated in the McKinsey Forward leadership cohort (Sep–Dec 2025), earned OCI AI Foundations & Generative AI certification, and completed the Kaggle AI Agents Intensive.",
+    "tags": ["JPMorgan Forage", "McKinsey Forward", "OCI Certified", "Kaggle AI Agents"]
+  },
+  {
+    "id": "msc-dau-2026",
+    "chapter": "Chapter 05",
+    "period": "2026 – Present",
+    "title": "M.Sc. Information Technology — Dhirubhai Ambani University",
+    "subtitle": "Gandhinagar, Gujarat (formerly DA-IICT)",
+    "description": "Currently pursuing M.Sc. IT at DAU, diving deep into scalable backend systems (Spring Boot, FastAPI, PostgreSQL) alongside generative AI, RAG, LangGraph agents, and MCP.",
+    "tags": ["M.Sc. IT @ DAU", "Spring Boot", "FastAPI", "LangGraph", "MCP"]
+  }
+]

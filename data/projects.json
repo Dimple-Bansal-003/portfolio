@@ -1,0 +1,213 @@
+[
+  {
+    "id": "plannr",
+    "name": "Plannr",
+    "subtitle": "Deterministic Coursework & Exam Study Planner",
+    "category": "Live Web App",
+    "visualType": "plannr",
+    "repoUrl": "https://github.com/Dimple-Bansal-003/Plannr",
+    "liveUrl": "https://plannr-pi.vercel.app",
+    "status": "live",
+    "problemStatement": "Most student scheduling tools require intrusive calendar permissions, enforce login gates, or rely on opaque prioritization that hides why a study block was scheduled.",
+    "solution": "Built an honest, deterministic study planner using a transparent urgency-times-importance priority engine, 50-minute focus blocks with breaks, and 100% client-side local persistence.",
+    "contribution": "Engineered the strict TypeScript scheduling logic, priority scoring formula, overcommit detection ('At Risk' flags), and responsive planning interface deployed on Vercel.",
+    "keyFeatures": [
+      "Deterministic Priority Score = Urgency × Importance (zero AI randomness)",
+      "Explainable scheduling reason visible on every session",
+      "Automatic partitioning into 50-minute focus blocks with 10-minute breaks",
+      "Honest 'At Risk' overcommit warnings and pinned overdue alerts",
+      "Zero permissions, zero login wall, and local client-side storage"
+    ],
+    "tags": ["TypeScript", "React Native", "Expo", "Deterministic Engine", "Vercel"],
+    "architectureSteps": [
+      {
+        "step": "01 · Input",
+        "node": "Coursework & Exam Deadlines",
+        "detail": "Captures subjects, effort hours, importance (1–5), and deadlines directly in local storage."
+      },
+      {
+        "step": "02 · Scoring",
+        "node": "Urgency × Importance Engine",
+        "detail": "Ranks tasks deterministically using 1 / max(days_remaining, 0.5) × Importance."
+      },
+      {
+        "step": "03 · Partitioning",
+        "node": "50-Min Focus Block Allocator",
+        "detail": "Splits large tasks into 50-minute deep-work intervals and flags unschedulable workloads as At Risk."
+      },
+      {
+        "step": "04 · Delivery",
+        "node": "Client-Side Vercel Deployment",
+        "detail": "Serves an inspectable, privacy-first schedule live at plannr-pi.vercel.app."
+      }
+    ]
+  },
+  {
+    "id": "ai-agent-lab",
+    "name": "AI Agents Lab",
+    "subtitle": "Stateful Multi-Tool Code Analysis Agent",
+    "category": "AI & Agentic Systems",
+    "visualType": "agents",
+    "repoUrl": "https://github.com/Dimple-Bansal-003/ai-agent-lab",
+    "liveUrl": "",
+    "status": "code only",
+    "problemStatement": "Single-turn LLM prompts struggle to inspect multi-faceted code quality consistently because they lack persistent state and repeatable static-analysis tool hooks.",
+    "solution": "Constructed a stateful, multi-tool AI agent using LangGraph and the Gemini API—starting from raw API calls to understand the loop before layering structured tool orchestration.",
+    "contribution": "Built the iterative LangGraph reasoning graph, persistent memory state, and three custom static-analysis tools for readability scoring, complexity analysis, and security auditing.",
+    "keyFeatures": [
+      "Built progressively from raw Gemini API calls to LangGraph orchestration",
+      "Persistent memory state across multi-turn analysis iterations",
+      "Custom static-analysis tools: score_readability, complexity, and security audit",
+      "Automated structured code review output"
+    ],
+    "tags": ["Python", "LangGraph", "Gemini API", "Tool Calling"],
+    "architectureSteps": [
+      {
+        "step": "01 · Baseline",
+        "node": "Direct Gemini API Loop",
+        "detail": "Established raw prompt-response cycles before introducing graph abstractions."
+      },
+      {
+        "step": "02 · Memory",
+        "node": "LangGraph Persistent State",
+        "detail": "Tracks code context, tool observations, and review turns across steps."
+      },
+      {
+        "step": "03 · Tools",
+        "node": "Readability · Complexity · Security",
+        "detail": "Routes agent tool calls to three dedicated static-analysis functions."
+      },
+      {
+        "step": "04 · Report",
+        "node": "Automated Code Quality Audit",
+        "detail": "Synthesizes tool outputs into clear engineering feedback."
+      }
+    ]
+  },
+  {
+    "id": "resume-parser",
+    "name": "Resume Parser Using LangChain",
+    "subtitle": "Multi-Format Document to Structured JSON Extractor",
+    "category": "AI & Agentic Systems",
+    "visualType": "parser",
+    "repoUrl": "https://github.com/Dimple-Bansal-003/Resume-Parser-Using-Langchain",
+    "liveUrl": "",
+    "status": "code only",
+    "problemStatement": "Resumes arrive across inconsistent PDF, DOCX, and plain-text layouts, making downstream parsing and structured recruiting workflows error-prone.",
+    "solution": "Built an intelligent resume extraction pipeline combining LangChain and Google Gemini AI to ingest PDF, DOCX, and TXT files and output clean, structured JSON.",
+    "contribution": "Implemented multi-format document extraction, LangChain prompt orchestration, and schema-oriented JSON formatting for downstream automation.",
+    "keyFeatures": [
+      "Supports PDF, DOCX, and TXT resume formats",
+      "Powered by LangChain orchestration and Google Gemini AI",
+      "Transforms unstructured layouts into clean structured JSON",
+      "Designed for HR automation and recruiting workflows"
+    ],
+    "tags": ["Python", "LangChain", "Gemini API", "Structured JSON"],
+    "architectureSteps": [
+      {
+        "step": "01 · Ingest",
+        "node": "PDF / DOCX / TXT Loader",
+        "detail": "Reads heterogeneous document formats into clean text streams."
+      },
+      {
+        "step": "02 · Chain",
+        "node": "LangChain Extraction Prompt",
+        "detail": "Guides field identification across education, experience, skills, and projects."
+      },
+      {
+        "step": "03 · Model",
+        "node": "Google Gemini AI Inference",
+        "detail": "Interprets varied resume structures into canonical sections."
+      },
+      {
+        "step": "04 · Output",
+        "node": "Normalized JSON Payload",
+        "detail": "Emits machine-readable JSON ready for downstream applications."
+      }
+    ]
+  },
+  {
+    "id": "diet-recommendation",
+    "name": "Diet Recommendation System",
+    "subtitle": "Personalized Nutrition & Meal Planner",
+    "category": "AI & Agentic Systems",
+    "visualType": "diet",
+    "repoUrl": "https://github.com/Dimple-Bansal-003/Diet-Recommendation-System-Using-Google-GenerativeAi",
+    "liveUrl": "",
+    "status": "code only",
+    "problemStatement": "Generic diet templates ignore user-specific medical conditions, dietary preferences, and personal wellness targets.",
+    "solution": "Created a Google Generative AI nutrition application that processes age, health goals, preferences, and medical conditions to produce tailored daily meal plans.",
+    "contribution": "Designed the structured constraint prompt workflow and LLM reasoning pipeline generating daily meal recommendations, calorie breakdowns, and nutritional guidance.",
+    "keyFeatures": [
+      "Multi-factor user profiling (age, goals, medical conditions, preferences)",
+      "LLM-driven meal plan synthesis via Google Gemini API",
+      "Per-meal calorie breakdowns and daily nutritional guidance",
+      "Adaptable constraint prompting"
+    ],
+    "tags": ["Python", "Google Gemini API", "Prompt Engineering"],
+    "architectureSteps": [
+      {
+        "step": "01 · Constraints",
+        "node": "Health & Dietary Profile",
+        "detail": "Collects age, wellness targets, preferences, and medical conditions."
+      },
+      {
+        "step": "02 · Assembly",
+        "node": "Structured Guardrail Prompt",
+        "detail": "Encodes dietary boundaries cleanly for generative reasoning."
+      },
+      {
+        "step": "03 · Reasoning",
+        "node": "Google Gemini Nutrition Engine",
+        "detail": "Balances daily macronutrients and calorie constraints."
+      },
+      {
+        "step": "04 · Plan",
+        "node": "Meal Plan & Calorie Breakdown",
+        "detail": "Delivers structured daily meals with actionable guidance."
+      }
+    ]
+  },
+  {
+    "id": "expense-tracker",
+    "name": "AI-Powered Expense Tracker & Forecaster",
+    "subtitle": "CSV Finance Analytics & ML Spend Forecasting",
+    "category": "AI & ML Systems",
+    "visualType": "expense",
+    "repoUrl": "https://github.com/Dimple-Bansal-003/expense-tracker",
+    "liveUrl": "",
+    "status": "code only",
+    "problemStatement": "Personal finance spreadsheets summarize historical expenses well but rarely provide visual spending breakdowns paired with predictive future forecasts.",
+    "solution": "Developed an interactive Streamlit personal finance dashboard that parses uploaded CSV logs with Pandas, visualizes patterns, and forecasts future spending via Scikit-Learn regression.",
+    "contribution": "Implemented CSV ingestion, Pandas data aggregation, interactive visual charts, and regression-based future expenditure modeling.",
+    "keyFeatures": [
+      "Parses user-uploaded CSV files alongside sample expense data",
+      "Dynamic visual breakdown of spending patterns",
+      "Scikit-Learn regression model for future expense forecasting",
+      "Clean interactive UI built with Streamlit"
+    ],
+    "tags": ["Python", "Streamlit", "Scikit-Learn", "Pandas"],
+    "architectureSteps": [
+      {
+        "step": "01 · Upload",
+        "node": "CSV Expense Log Parser",
+        "detail": "Ingests uploaded transaction CSV files into Pandas DataFrames."
+      },
+      {
+        "step": "02 · Aggregate",
+        "node": "Category & Time Grouping",
+        "detail": "Computes category distributions and historical spending series."
+      },
+      {
+        "step": "03 · Forecast",
+        "node": "Scikit-Learn Regression Model",
+        "detail": "Fits trend curves over past expenses to project future spend."
+      },
+      {
+        "step": "04 · Dashboard",
+        "node": "Streamlit Visual Analytics",
+        "detail": "Renders interactive spending charts and automated insights."
+      }
+    ]
+  }
+]
