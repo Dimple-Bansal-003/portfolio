@@ -63,7 +63,7 @@ export default function RootLayout({
       lang="en"
       className={`dark ${plusJakarta.variable} ${cormorant.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="font-sans antialiased text-[#F8FAFC] selection:bg-[#F5B700]/28">
+      <body className="font-sans antialiased text-[#F5F5F0] selection:bg-[#FF2E36]/30">
         <MotionProvider>{children}</MotionProvider>
       </body>
     </html>

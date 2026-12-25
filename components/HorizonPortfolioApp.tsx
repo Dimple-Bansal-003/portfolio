@@ -9,53 +9,43 @@ import {
   credentials,
   githubSync,
 } from "@/lib/data";
-import { HorizonWorld3D } from "@/components/HorizonWorld3D";
+import { HeroWindTunnel3D } from "@/components/HeroWindTunnel3D";
 import { F1DriftIntro } from "@/components/F1DriftIntro";
 import { F1Scrollbar } from "@/components/F1Scrollbar";
-import { CursorStudio } from "@/components/CursorStudio";
 import { StudioNav } from "@/components/StudioNav";
 import { SceneHero } from "@/components/SceneHero";
-import { AboutStudioScene } from "@/components/AboutStudioScene";
+import { AboutEditorial } from "@/components/AboutEditorial";
 import { ExhibitionShell } from "@/components/ExhibitionShell";
-import { EducationTimeline } from "@/components/EducationTimeline";
-import { ContactScene } from "@/components/ContactScene";
-import { SpatialFlightDock } from "@/components/SpatialFlightDock";
+import { RecordAndCV } from "@/components/RecordAndCV";
+import { ContactAtelier } from "@/components/ContactAtelier";
+import { CurriculumVitaeModal } from "@/components/CurriculumVitaeModal";
 
 export function HorizonPortfolioApp() {
   const [replayKey, setReplayKey] = useState(0);
-  const [breakoutEpoch, setBreakoutEpoch] = useState(0);
   const [soundEnabled, setSoundEnabled] = useState(false);
+  const [cvOpen, setCvOpen] = useState(false);
 
   return (
     <div className="relative min-h-screen flex flex-col">
-      <HorizonWorld3D />
-      <F1DriftIntro
-        replayKey={replayKey}
-        soundEnabled={soundEnabled}
-        onBreakoutComplete={() => setBreakoutEpoch((k) => k + 1)}
-      />
+      <HeroWindTunnel3D />
+      <F1DriftIntro replayKey={replayKey} soundEnabled={soundEnabled} />
       <F1Scrollbar />
-      <CursorStudio />
       <StudioNav
         site={site}
-        profile={profile}
-        projects={projects}
         soundEnabled={soundEnabled}
         onToggleSound={() => setSoundEnabled((prev) => !prev)}
+        onReplayIntro={() => setReplayKey((k) => k + 1)}
+        onOpenCV={() => setCvOpen(true)}
       />
       <main id="main-content" className="flex-1 pr-6 sm:pr-10">
         <SceneHero
           site={site}
           profile={profile}
           soundEnabled={soundEnabled}
-          breakoutEpoch={breakoutEpoch}
           onReplayOpening={() => setReplayKey((k) => k + 1)}
+          onOpenCV={() => setCvOpen(true)}
         />
-        <AboutStudioScene
-          profile={profile}
-          site={site}
-          soundEnabled={soundEnabled}
-        />
+        <AboutEditorial profile={profile} soundEnabled={soundEnabled} />
         <ExhibitionShell
           projects={projects}
           skills={profile.skills}
@@ -64,21 +54,25 @@ export function HorizonPortfolioApp() {
           initialSyncData={githubSync}
           soundEnabled={soundEnabled}
         />
-        <EducationTimeline
+        <RecordAndCV
           timeline={timeline}
           credentials={credentials}
-          profile={profile}
-          site={site}
+          onOpenCV={() => setCvOpen(true)}
         />
       </main>
-      <ContactScene
+      <ContactAtelier
         profile={profile}
         site={site}
         initialSyncData={githubSync}
+        onOpenCV={() => setCvOpen(true)}
       />
-      <SpatialFlightDock
-        soundEnabled={soundEnabled}
-        onReplayF1={() => setReplayKey((k) => k + 1)}
+      <CurriculumVitaeModal
+        open={cvOpen}
+        onClose={() => setCvOpen(false)}
+        profile={profile}
+        projects={projects}
+        timeline={timeline}
+        credentials={credentials}
       />
     </div>
   );

@@ -245,13 +245,19 @@ export function F1DriftIntro({
       }
     };
 
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closeIntro();
+    };
+
     window.addEventListener("pointermove", onPointerMove, { passive: true });
     window.addEventListener("touchmove", onTouchMove, { passive: true });
+    window.addEventListener("keydown", onKeyDown);
     return () => {
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("touchmove", onTouchMove);
+      window.removeEventListener("keydown", onKeyDown);
     };
-  }, [open]);
+  }, [open, closeIntro]);
 
   // Main 3D + Smoke + Shattered-Glass Loop
   useEffect(() => {
@@ -426,17 +432,17 @@ export function F1DriftIntro({
           120
         );
 
-        // Studio lighting matching garage photo aesthetic
-        scene.add(new THREE.AmbientLight(0xdbeafe, 0.75));
-        const keyLight = new THREE.DirectionalLight(0xffffff, 2.4);
+        // Studio lighting matching carbon pit-garage aesthetic
+        scene.add(new THREE.AmbientLight(0xe5e7eb, 0.78));
+        const keyLight = new THREE.DirectionalLight(0xffffff, 2.5);
         keyLight.position.set(4, 7, 5);
         scene.add(keyLight);
 
-        const goldRim = new THREE.SpotLight(0xf5b700, 26, 26, Math.PI / 4, 0.6);
-        goldRim.position.set(-5, 4.5, 3);
-        scene.add(goldRim);
+        const ivoryRim = new THREE.SpotLight(0xf4f3ee, 28, 28, Math.PI / 4, 0.55);
+        ivoryRim.position.set(-5, 4.5, 3);
+        scene.add(ivoryRim);
 
-        const crimsonRim = new THREE.PointLight(0xdc2626, 14, 18);
+        const crimsonRim = new THREE.PointLight(0xff2e36, 18, 20);
         crimsonRim.position.set(4, 2.2, -3.5);
         scene.add(crimsonRim);
 
@@ -635,7 +641,6 @@ export function F1DriftIntro({
             rig.wheels.forEach((w) => {
               w.rotation.x += spinRate;
             });
-            rig.ponytail.rotation.y = Math.sin(elapsed * 26) * 0.34;
             rig.exhaustFlame.visible = true;
             rig.exhaustFlame.scale.set(
               1.1,
@@ -729,7 +734,6 @@ export function F1DriftIntro({
             rig.wheels.forEach((w) => {
               w.rotation.x += 0.95;
             });
-            rig.ponytail.rotation.y = Math.sin(elapsed * 32) * 0.35;
             rig.exhaustFlame.visible = true;
             rig.exhaustFlame.scale.set(1.5, 1.5, 2.4);
 
@@ -970,14 +974,14 @@ export function F1DriftIntro({
           {/* Top Studio Telemetry Header (Hidden once glass begins healing) */}
           {!isHealing && (
             <div
-              className="relative z-50 flex items-center justify-between gap-2 px-4 py-4 sm:px-8"
+              className="relative z-50 flex items-center justify-between gap-2 px-4 py-5 sm:px-8"
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#F5B700]/40 bg-[#091224]/85 px-3.5 py-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-[#F5B700] backdrop-blur-md">
+              <div className="inline-flex items-center gap-2 rounded-md border border-white/15 bg-[#08090C]/85 px-3 py-1.5 font-mono text-[10px] sm:text-[11px] uppercase tracking-widest text-[#E5E7EB] backdrop-blur-md">
                 {stage === "ready" ? (
-                  <Power className="h-3.5 w-3.5 text-[#EF4444]" aria-hidden="true" />
+                  <Power className="h-3.5 w-3.5 text-[#FF2E36]" aria-hidden="true" />
                 ) : (
-                  <Flame className="h-3.5 w-3.5 text-[#F5B700]" aria-hidden="true" />
+                  <Flame className="h-3.5 w-3.5 text-[#FF2E36]" aria-hidden="true" />
                 )}
                 <span>{roundIndicator}</span>
               </div>
@@ -987,21 +991,21 @@ export function F1DriftIntro({
                   type="button"
                   onClick={() => setIntroMuted((m) => !m)}
                   aria-label={introMuted ? "Unmute engine audio" : "Mute engine audio"}
-                  className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/20 bg-[#091224]/85 text-[#E2E8F0] hover:border-[#F5B700] transition-colors backdrop-blur-md cursor-pointer"
+                  className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/15 bg-[#08090C]/85 text-[#E5E7EB] hover:border-white/40 transition-colors backdrop-blur-md cursor-pointer"
                 >
                   {introMuted ? (
-                    <VolumeX className="h-3.5 w-3.5 text-[#94A3B8]" aria-hidden="true" />
+                    <VolumeX className="h-3.5 w-3.5 text-[#989DA8]" aria-hidden="true" />
                   ) : (
-                    <Volume2 className="h-3.5 w-3.5 text-[#F5B700]" aria-hidden="true" />
+                    <Volume2 className="h-3.5 w-3.5 text-[#F4F3EE]" aria-hidden="true" />
                   )}
                 </button>
 
                 <button
                   type="button"
                   onClick={closeIntro}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-[#091224]/85 px-4 py-1.5 font-mono text-xs text-[#F8FAFC] hover:border-[#F5B700] hover:text-[#F5B700] transition-colors backdrop-blur-md cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-white/15 bg-[#08090C]/85 px-3.5 py-1.5 font-mono text-xs text-[#F5F5F0] hover:border-[#FF2E36] hover:text-white transition-colors backdrop-blur-md cursor-pointer"
                 >
-                  <span>Skip Intro</span>
+                  <span>Skip</span>
                   <SkipForward className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
               </div>
@@ -1010,15 +1014,15 @@ export function F1DriftIntro({
 
           {/* Clear "Click anywhere to start the engine" Prompt on Ready Stage */}
           {stage === "ready" && (
-            <div className="pointer-events-none absolute inset-x-0 bottom-8 sm:bottom-12 z-50 flex flex-col items-center gap-3 px-4 text-center">
-              <div className="inline-flex items-center gap-3 rounded-full border border-[#F5B700]/55 bg-[#091224]/88 px-6 py-3 shadow-[0_0_40px_rgba(245,183,0,0.28)] backdrop-blur-md">
-                <span className="h-2.5 w-2.5 rounded-full bg-[#EF4444] animate-pulse" />
-                <span className="font-mono text-xs sm:text-sm font-semibold uppercase tracking-[0.18em] text-[#F8FAFC]">
+            <div className="pointer-events-none absolute inset-x-0 bottom-8 sm:bottom-12 z-50 flex flex-col items-center gap-2.5 px-4 text-center">
+              <div className="inline-flex items-center gap-3 rounded-lg border border-white/20 bg-[#08090C]/90 px-6 py-3 shadow-2xl backdrop-blur-md">
+                <span className="h-2 w-2 rounded-full bg-[#FF2E36] animate-pulse" />
+                <span className="font-mono text-xs sm:text-sm font-medium uppercase tracking-[0.18em] text-[#F5F5F0]">
                   Click anywhere to start the engine
                 </span>
               </div>
-              <p className="font-mono text-[11px] text-[#94A3B8]">
-                Move cursor or swipe to rotate chassis · Dimple Bansal F1 Telemetry Studio
+              <p className="font-mono text-[11px] text-[#989DA8]">
+                Move cursor or swipe to rotate chassis · Esc to enter portfolio
               </p>
             </div>
           )}

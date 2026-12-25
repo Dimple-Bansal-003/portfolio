@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ProjectExhibition } from "@/components/ProjectExhibition";
-import { SkillsBlueprint } from "@/components/SkillsBlueprint";
+import { WorksExhibition } from "@/components/WorksExhibition";
+import { CapabilitiesMatrix } from "@/components/CapabilitiesMatrix";
 import {
   fetchLiveGithubRepos,
   mergeLiveReposIntoProjects,
@@ -52,19 +52,19 @@ export function ExhibitionShell({
 
   const handleInspectProject = (projectId: string) => {
     setActiveProjectId(projectId);
-    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+    document.getElementById("works")?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
     <>
-      <ProjectExhibition
+      <WorksExhibition
         projects={mergedProjects}
         activeProjectId={activeProjectId}
         onSelectProject={setActiveProjectId}
         highlightedSkill={selectedSkill}
         soundEnabled={soundEnabled}
       />
-      <SkillsBlueprint
+      <CapabilitiesMatrix
         skills={skills}
         projects={mergedProjects}
         credentials={credentials}

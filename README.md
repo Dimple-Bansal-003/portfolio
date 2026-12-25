@@ -1,33 +1,23 @@
-# Dimple Bansal — Interactive 3D Engineering Portfolio
+# Dimple Bansal — Software Engineer & AI Systems Portfolio
 
-Personal software engineering portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js (WebGL)**, **Framer Motion**, and **Tailwind CSS**, featuring an interactive F1 studio turntable, smoke-donut breakout sequence, 3D system architecture models, and real-time GitHub synchronization.
+Editorial software engineering portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js (WebGL)**, **Framer Motion**, and **Tailwind CSS**, featuring an interactive F1 carbon-chassis studio intro, aerodynamic WebGL wind-tunnel background, top-view F1 scrollbar, interactive project workbenches, and live GitHub repository synchronization.
 
-> **Live Website:** Deploy from this repository on Vercel and link your custom `.vercel.app` or `.me` URL here (GitHub **About -> Website**).
+> **Live Website:** [portfolio-eight-sigma-j4um04nbmh.vercel.app](https://portfolio-eight-sigma-j4um04nbmh.vercel.app)
 
-## Highlights
+## Architecture & Features
 
-- **Interactive 3D F1 Opening & Telemetry Experience:** Cursor- and touch-reactive 3D F1 chassis turntable (`RoomEnvironment` PBR lighting), click-to-start donut tire smoke simulation, screen-break shatter transition, and a custom top-view F1 car scrollbar.
-- **3D Architecture Viewer & Case Studies:** Dedicated interactive Three.js system models and interactive application previews for public builds including **Plannr**, **AI Agents Lab**, **Resume Parser Using LangChain**, **Diet Recommendation System**, and **AI-Powered Expense Tracker & Forecaster**.
-- **Skills Evidence Matrix:** Selecting any engineering skill dynamically surfaces practical project and certification evidence.
-- **Automatic GitHub Synchronization:** Automatically reflects newly published public repositories from [@Dimple-Bansal-003](https://github.com/Dimple-Bansal-003) on load alongside scheduled static snapshot refreshes.
+- **Interactive 3D F1 Intro & Wind-Tunnel Streamlines:** Cursor/touch-reactive 3D carbon F1 turntable (`RoomEnvironment` PBR reflections), circular tire-smoke donut physics, reference glass shatter transition, custom top-view F1 scrollbar, and reactive `HeroWindTunnel3D` WebGL streamlines.
+- **Interactive Project Workbenches:** Live deterministic priority calculator (**Plannr**), stateful LangGraph tool-calling trace (**AI Agents Lab**), document-to-JSON pipeline viewer (**Resume Parser**), constraint meal simulator (**Diet Recommendation System**), and regression spending preview (**Expense Tracker & Forecaster**).
+- **Capabilities Evidence Matrix & Built-In Print CV:** Interactive stack tracer paired with a print-ready white-paper **Curriculum Vitae** modal (`window.print()`).
+- **Automatic GitHub Sync:** Automatically fetches newly published public repositories from [@Dimple-Bansal-003](https://github.com/Dimple-Bansal-003) on load alongside scheduled static snapshot updates.
 
 ## Tech Stack
 
-- **Frontend:** Next.js 15 (Static Export), React 19, TypeScript, Tailwind CSS v4
+- **Framework:** Next.js 15 (`output: "export"`), React 19, TypeScript
 - **3D & Motion:** Three.js (`MeshPhysicalMaterial`, `ACESFilmicToneMapping`, `RoomEnvironment`), Framer Motion
-- **UI Primitives:** Radix Slot, Lucide Icons, Class Variance Authority
+- **Styling:** Tailwind CSS v4, Radix UI, Lucide Icons
 
-## Featured Repositories
-
-| Project | Stack | Links |
-| :--- | :--- | :--- |
-| **Plannr** | TypeScript, React, Next.js | [Repo](https://github.com/Dimple-Bansal-003/Plannr) · [Live](https://plannr-pi.vercel.app) |
-| **AI Agents Lab** | Python, LangGraph, Gemini API | [Repo](https://github.com/Dimple-Bansal-003/ai-agent-lab) |
-| **Resume Parser Using LangChain** | Python, LangChain, Gemini AI | [Repo](https://github.com/Dimple-Bansal-003/Resume-Parser-Using-Langchain) |
-| **Diet Recommendation System** | Python, Generative AI | [Repo](https://github.com/Dimple-Bansal-003/Diet-Recommendation-System-Using-Google-GenerativeAi) |
-| **AI-Powered Expense Tracker** | Python, Streamlit, scikit-learn, pandas | [Repo](https://github.com/Dimple-Bansal-003/expense-tracker) |
-
-## Local Development
+## Run Locally
 
 ```bash
 npm install
