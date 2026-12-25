@@ -1,36 +1,47 @@
-# Dimple Bansal — Portfolio
+# Dimple Bansal — Interactive 3D Engineering Portfolio
 
-A 3D Formula-1 inspired Next.js portfolio built with Three.js (`F1DriftIntro`, `HorizonWorld3D`, and interactive 3D project models), Framer Motion, Tailwind CSS, a top-view F1 car custom scrollbar, and automatic live GitHub repository synchronization.
+Personal software engineering portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js (WebGL)**, **Framer Motion**, and **Tailwind CSS**, featuring an interactive F1 studio turntable, smoke-donut breakout sequence, 3D system architecture models, and real-time GitHub synchronization.
 
-## Run Locally
+> **Live Website:** Deploy from this repository on Vercel and link your custom `.vercel.app` or `.me` URL here (GitHub **About -> Website**).
+
+## Highlights
+
+- **Interactive 3D F1 Opening & Telemetry Experience:** Cursor- and touch-reactive 3D F1 chassis turntable (`RoomEnvironment` PBR lighting), click-to-start donut tire smoke simulation, screen-break shatter transition, and a custom top-view F1 car scrollbar.
+- **3D Architecture Viewer & Case Studies:** Dedicated interactive Three.js system models and interactive application previews for public builds including **Plannr**, **AI Agents Lab**, **Resume Parser Using LangChain**, **Diet Recommendation System**, and **AI-Powered Expense Tracker & Forecaster**.
+- **Skills Evidence Matrix:** Selecting any engineering skill dynamically surfaces practical project and certification evidence.
+- **Automatic GitHub Synchronization:** Automatically reflects newly published public repositories from [@Dimple-Bansal-003](https://github.com/Dimple-Bansal-003) on load alongside scheduled static snapshot refreshes.
+
+## Tech Stack
+
+- **Frontend:** Next.js 15 (Static Export), React 19, TypeScript, Tailwind CSS v4
+- **3D & Motion:** Three.js (`MeshPhysicalMaterial`, `ACESFilmicToneMapping`, `RoomEnvironment`), Framer Motion
+- **UI Primitives:** Radix Slot, Lucide Icons, Class Variance Authority
+
+## Featured Repositories
+
+| Project | Stack | Links |
+| :--- | :--- | :--- |
+| **Plannr** | TypeScript, React, Next.js | [Repo](https://github.com/Dimple-Bansal-003/Plannr) · [Live](https://plannr-pi.vercel.app) |
+| **AI Agents Lab** | Python, LangGraph, Gemini API | [Repo](https://github.com/Dimple-Bansal-003/ai-agent-lab) |
+| **Resume Parser Using LangChain** | Python, LangChain, Gemini AI | [Repo](https://github.com/Dimple-Bansal-003/Resume-Parser-Using-Langchain) |
+| **Diet Recommendation System** | Python, Generative AI | [Repo](https://github.com/Dimple-Bansal-003/Diet-Recommendation-System-Using-Google-GenerativeAi) |
+| **AI-Powered Expense Tracker** | Python, Streamlit, scikit-learn, pandas | [Repo](https://github.com/Dimple-Bansal-003/expense-tracker) |
+
+## Local Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
-
-## Build Static Export (`out/`)
+Build static export output (`out/`):
 
 ```bash
 npm run build
 ```
 
-## Edit Content Without Touching Components
+## Contact
 
-All site content lives in `/data/*.json`:
-- `data/site.json` — titles, hero copy, resume PDF path (`topBar.resumeUrl`), artwork paths
-- `data/profile.json` — bio, mindset pillars, education, skills, contact links
-- `data/timeline.json` — academic progression entries
-- `data/projects.json` — featured project case studies & architecture pipelines
-- `data/credentials.json` — JPMorgan Forage, McKinsey Forward, OCI, Kaggle
-- `data/github-sync.json` — static fallback refreshed automatically via `npm run sync:github`
-
-### Add Your Resume PDF
-1. Place your PDF at `public/resume.pdf`.
-2. In `data/site.json`, set `"resumeUrl": "/resume.pdf"`.
-
-### Automatic GitHub Updates & Vercel Auto-Deploy
-- **Instant Live Sync**: `lib/github-client.ts` queries GitHub's public API for `Dimple-Bansal-003` (cached for 5 minutes with a manual **Refresh** button), automatically surfacing newly pushed public repositories in both **Featured Systems** and **Latest on GitHub** while filtering out private/excluded repositories.
-- **Scheduled CI Sync**: `.github/workflows/sync-github.yml` runs every 6 hours (`workflow_dispatch` also supported) to refresh `data/github-sync.json` and commit updates cleanly, triggering automatic Vercel rebuilds when connected to Vercel.
+- **Email:** [dimple03bansal@gmail.com](mailto:dimple03bansal@gmail.com)
+- **GitHub:** [github.com/Dimple-Bansal-003](https://github.com/Dimple-Bansal-003)
+- **LinkedIn:** [linkedin.com/in/dimple-369-bansal](https://www.linkedin.com/in/dimple-369-bansal)

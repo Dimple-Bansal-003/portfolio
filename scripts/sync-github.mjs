@@ -55,6 +55,7 @@ async function main() {
         !repo.private &&
         !repo.fork &&
         repo.name !== username &&
+        repo.name.toLowerCase() !== "portfolio" &&
         !isExcludedRepo(repo.name)
     )
     .map((repo) => ({

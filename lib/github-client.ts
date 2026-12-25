@@ -68,7 +68,14 @@ export async function fetchLiveGithubRepos(
 
     const repos: SyncedRepo[] = [];
     for (const r of raw) {
-      if (r.private || r.fork || r.name === username) continue;
+      if (
+        r.private ||
+        r.fork ||
+        r.name === username ||
+        r.name.toLowerCase() === "portfolio"
+      ) {
+        continue;
+      }
       const digest = await sha256Hex(r.name);
       if (!digest || EXCLUDED_REPO_DIGESTS.has(digest)) continue;
 
