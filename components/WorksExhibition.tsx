@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Check, ExternalLink, Github } from "lucide-react";
+import { DepthPrismCard } from "@/components/DepthPrismCard";
 import { ProjectSimulator } from "@/components/ProjectSimulator";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -117,8 +118,11 @@ export function WorksExhibition({
               animate={{ opacity: 1, y: 0 }}
               exit={prefersReducedMotion ? undefined : { opacity: 0, y: -6 }}
               transition={{ duration: 0.22 }}
-              className="rounded-xl border border-white/10 bg-[#111319]/90 p-5 sm:p-7 space-y-6"
             >
+              <DepthPrismCard
+                className="rounded-xl border border-white/10 bg-[#111319]/90 p-5 sm:p-7"
+                innerClassName="space-y-6"
+              >
               <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                 <div className="space-y-1.5 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
@@ -251,6 +255,7 @@ export function WorksExhibition({
                   </ul>
                 )}
               </div>
+              </DepthPrismCard>
             </motion.article>
           </AnimatePresence>
         </div>

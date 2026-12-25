@@ -1,12 +1,12 @@
 # Dimple Bansal — Software Engineer & AI Systems Portfolio
 
-Editorial software engineering portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js (WebGL)**, **Framer Motion**, and **Tailwind CSS**, featuring an interactive F1 carbon-chassis studio intro, aerodynamic WebGL wind-tunnel background, top-view F1 scrollbar, interactive project workbenches, and live GitHub repository synchronization.
+Interactive 3D software engineering portfolio built with **Next.js (App Router)**, **TypeScript**, **Three.js (WebGL)**, **Framer Motion**, and **Tailwind CSS**, featuring an orbital aperture convergence intro, an interactive PBR crystal gyroscope monolith (`SpatialPrismField3D`), reactive 3D prism cards, interactive project workbenches, a built-in printable CV modal, and live GitHub repository synchronization.
 
 > **Live Website:** [portfolio-eight-sigma-j4um04nbmh.vercel.app](https://portfolio-eight-sigma-j4um04nbmh.vercel.app)
 
 ## Architecture & Features
 
-- **Interactive 3D F1 Intro & Wind-Tunnel Streamlines:** Cursor/touch-reactive 3D carbon F1 turntable (`RoomEnvironment` PBR reflections), circular tire-smoke donut physics, reference glass shatter transition, custom top-view F1 scrollbar, and reactive `HeroWindTunnel3D` WebGL streamlines.
+- **3D Spatial Gyroscope Monolith & Orbital Aperture:** Interactive PBR glass and brushed-obsidian polyhedral gyroscope with orbiting node packets reacting smoothly to pointer motion, harmonic core pulses, and vertical scroll (`RoomEnvironment` specular lighting + WebGL kinetic aperture intro).
 - **Interactive Project Workbenches:** Live deterministic priority calculator (**Plannr**), stateful LangGraph tool-calling trace (**AI Agents Lab**), document-to-JSON pipeline viewer (**Resume Parser**), constraint meal simulator (**Diet Recommendation System**), and regression spending preview (**Expense Tracker & Forecaster**).
 - **Capabilities Evidence Matrix & Built-In Print CV:** Interactive stack tracer paired with a print-ready white-paper **Curriculum Vitae** modal (`window.print()`).
 - **Automatic GitHub Sync:** Automatically fetches newly published public repositories from [@Dimple-Bansal-003](https://github.com/Dimple-Bansal-003) on load alongside scheduled static snapshot updates.

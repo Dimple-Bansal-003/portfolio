@@ -9,9 +9,9 @@ import {
   credentials,
   githubSync,
 } from "@/lib/data";
-import { HeroWindTunnel3D } from "@/components/HeroWindTunnel3D";
-import { F1DriftIntro } from "@/components/F1DriftIntro";
-import { F1Scrollbar } from "@/components/F1Scrollbar";
+import { SpatialPrismField3D } from "@/components/SpatialPrismField3D";
+import { OrbitalOpeningIntro } from "@/components/OrbitalOpeningIntro";
+import { KineticScrollBeacon } from "@/components/KineticScrollBeacon";
 import { StudioNav } from "@/components/StudioNav";
 import { SceneHero } from "@/components/SceneHero";
 import { AboutEditorial } from "@/components/AboutEditorial";
@@ -22,14 +22,15 @@ import { CurriculumVitaeModal } from "@/components/CurriculumVitaeModal";
 
 export function HorizonPortfolioApp() {
   const [replayKey, setReplayKey] = useState(0);
+  const [pulseKey, setPulseKey] = useState(0);
   const [soundEnabled, setSoundEnabled] = useState(false);
   const [cvOpen, setCvOpen] = useState(false);
 
   return (
     <div className="relative min-h-screen flex flex-col">
-      <HeroWindTunnel3D />
-      <F1DriftIntro replayKey={replayKey} soundEnabled={soundEnabled} />
-      <F1Scrollbar />
+      <SpatialPrismField3D pulseKey={pulseKey} />
+      <OrbitalOpeningIntro replayKey={replayKey} soundEnabled={soundEnabled} />
+      <KineticScrollBeacon />
       <StudioNav
         site={site}
         soundEnabled={soundEnabled}
@@ -37,13 +38,14 @@ export function HorizonPortfolioApp() {
         onReplayIntro={() => setReplayKey((k) => k + 1)}
         onOpenCV={() => setCvOpen(true)}
       />
-      <main id="main-content" className="flex-1 pr-6 sm:pr-10">
+      <main id="main-content" className="relative z-10 flex-1 pr-6 sm:pr-10">
         <SceneHero
           site={site}
           profile={profile}
           soundEnabled={soundEnabled}
           onReplayOpening={() => setReplayKey((k) => k + 1)}
           onOpenCV={() => setCvOpen(true)}
+          onPulseCore={() => setPulseKey((k) => k + 1)}
         />
         <AboutEditorial profile={profile} soundEnabled={soundEnabled} />
         <ExhibitionShell
@@ -60,12 +62,14 @@ export function HorizonPortfolioApp() {
           onOpenCV={() => setCvOpen(true)}
         />
       </main>
-      <ContactAtelier
-        profile={profile}
-        site={site}
-        initialSyncData={githubSync}
-        onOpenCV={() => setCvOpen(true)}
-      />
+      <div className="relative z-10">
+        <ContactAtelier
+          profile={profile}
+          site={site}
+          initialSyncData={githubSync}
+          onOpenCV={() => setCvOpen(true)}
+        />
+      </div>
       <CurriculumVitaeModal
         open={cvOpen}
         onClose={() => setCvOpen(false)}

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { DepthPrismCard } from "@/components/DepthPrismCard";
 import { Badge } from "@/components/ui/badge";
 import { playSpatialChime } from "@/lib/sound";
 import type { ProfileData } from "@/lib/types";
@@ -86,7 +87,10 @@ export function AboutEditorial({
         </div>
 
         <div className="lg:col-span-7 space-y-6">
-          <div className="rounded-xl border border-white/10 bg-[#111319]/80 p-6 sm:p-8 space-y-6">
+          <DepthPrismCard
+            className="rounded-xl border border-white/10 bg-[#111319]/85 p-6 sm:p-8"
+            innerClassName="space-y-6"
+          >
             <p className="text-sm sm:text-base leading-relaxed text-[#D4D6DC]">
               {profile.intro}
             </p>
@@ -122,7 +126,7 @@ export function AboutEditorial({
                 </motion.div>
               </AnimatePresence>
             </div>
-          </div>
+          </DepthPrismCard>
         </div>
       </div>
     </section>

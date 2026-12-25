@@ -41,7 +41,7 @@ export function playSpatialChime(
     osc.frequency.exponentialRampToValueAtTime(freqs[1], now + 0.14);
 
     gain.gain.setValueAtTime(0.0001, now);
-    gain.gain.exponentialRampToValueAtTime(0.032, now + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.03, now + 0.02);
     gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.24);
 
     osc.connect(gain);
@@ -53,68 +53,29 @@ export function playSpatialChime(
   }
 }
 
-export function playF1Effect(
-  enabled: boolean,
-  cue: "rev" | "donut" | "crack"
-) {
+export function playPrismHarmonic(enabled: boolean) {
   if (!enabled) return;
   try {
     const ctx = getCtx();
     if (!ctx) return;
     const now = ctx.currentTime;
 
-    if (cue === "rev") {
-      // Deep F1 ignition growl
-      const osc = ctx.createOscillator();
-      const filter = ctx.createBiquadFilter();
-      const gain = ctx.createGain();
-      osc.type = "sawtooth";
-      osc.frequency.setValueAtTime(75, now);
-      osc.frequency.exponentialRampToValueAtTime(190, now + 0.35);
-      osc.frequency.exponentialRampToValueAtTime(120, now + 0.85);
-      filter.type = "lowpass";
-      filter.frequency.setValueAtTime(640, now);
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.exponentialRampToValueAtTime(0.045, now + 0.08);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.9);
-      osc.connect(filter);
-      filter.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.92);
-    } else if (cue === "donut") {
-      // Rising V6 turbo acceleration + high RPM climb over 3s
-      const osc = ctx.createOscillator();
-      const filter = ctx.createBiquadFilter();
-      const gain = ctx.createGain();
-      osc.type = "sawtooth";
-      osc.frequency.setValueAtTime(115, now);
-      osc.frequency.exponentialRampToValueAtTime(420, now + 2.8);
-      filter.type = "lowpass";
-      filter.frequency.setValueAtTime(1200, now);
-      gain.gain.setValueAtTime(0.001, now);
-      gain.gain.exponentialRampToValueAtTime(0.042, now + 0.3);
-      gain.gain.setValueAtTime(0.042, now + 2.5);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.25);
-      osc.connect(filter);
-      filter.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 3.3);
-    } else {
-      // Glass shatter transient burst
+    [261.63, 392.0, 523.25].forEach((freq, idx) => {
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
-      osc.type = "triangle";
-      osc.frequency.setValueAtTime(1180, now);
-      osc.frequency.exponentialRampToValueAtTime(95, now + 0.22);
-      gain.gain.setValueAtTime(0.06, now);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(freq, now + idx * 0.045);
+      osc.frequency.exponentialRampToValueAtTime(freq * 1.25, now + 0.48 + idx * 0.05);
+
+      gain.gain.setValueAtTime(0.0001, now + idx * 0.045);
+      gain.gain.exponentialRampToValueAtTime(0.02, now + 0.09 + idx * 0.045);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + 0.65);
+
       osc.connect(gain);
       gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + 0.3);
-    }
+      osc.start(now + idx * 0.045);
+      osc.stop(now + 0.68);
+    });
   } catch {
     // Optional audio
   }

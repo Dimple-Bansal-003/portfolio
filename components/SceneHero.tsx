@@ -10,9 +10,10 @@ import {
   Linkedin,
   Mail,
   Play,
+  Sparkles,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { playSpatialChime } from "@/lib/sound";
+import { playPrismHarmonic, playSpatialChime } from "@/lib/sound";
 import type { ProfileData, SiteConfig } from "@/lib/types";
 
 interface SceneHeroProps {
@@ -21,6 +22,7 @@ interface SceneHeroProps {
   soundEnabled: boolean;
   onReplayOpening: () => void;
   onOpenCV: () => void;
+  onPulseCore: () => void;
 }
 
 export function SceneHero({
@@ -29,6 +31,7 @@ export function SceneHero({
   soundEnabled,
   onReplayOpening,
   onOpenCV,
+  onPulseCore,
 }: SceneHeroProps) {
   const prefersReducedMotion = useReducedMotion();
   const [roleIndex, setRoleIndex] = useState(0);
@@ -74,13 +77,13 @@ export function SceneHero({
         </div>
       </motion.div>
 
-      {/* Editorial Display Statement (Full-Width, Zero Clutter) */}
-      <div className="my-auto py-10 sm:py-14 space-y-6">
+      {/* Editorial Display Statement (Left-weighted cleanly on desktop beside 3D Monolith) */}
+      <div className="my-auto py-10 sm:py-14 space-y-6 lg:max-w-[590px]">
         <motion.h1
           initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, delay: 0.06, ease: [0.22, 1, 0.36, 1] }}
-          className="font-serif text-4xl sm:text-6xl lg:text-[74px] font-medium tracking-tight text-[#F5F5F0] leading-[1.03] max-w-4xl"
+          className="font-serif text-4xl sm:text-6xl lg:text-[66px] font-medium tracking-tight text-[#F5F5F0] leading-[1.03]"
         >
           {site.hero.headline}{" "}
           <span className="italic text-[#989DA8]">{site.hero.headlineAccent}</span>
@@ -90,7 +93,7 @@ export function SceneHero({
           initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.14 }}
-          className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#A3A8B3]"
+          className="max-w-lg text-base sm:text-lg leading-relaxed text-[#A3A8B3]"
         >
           I build scalable backend services in{" "}
           <span className="text-[#F5F5F0] font-medium">Java, Spring Boot, Python &amp; FastAPI</span>
@@ -130,11 +133,23 @@ export function SceneHero({
 
           <button
             type="button"
+            onClick={() => {
+              playPrismHarmonic(soundEnabled);
+              onPulseCore();
+            }}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-white/12 bg-[#111319]/85 px-3.5 py-2.5 font-mono text-xs text-[#D4D6DC] hover:border-[#FF2E36]/60 hover:text-white transition-colors cursor-pointer backdrop-blur-sm"
+          >
+            <Sparkles className="h-3.5 w-3.5 text-[#FF2E36]" aria-hidden="true" />
+            <span>Pulse 3D Core</span>
+          </button>
+
+          <button
+            type="button"
             onClick={onReplayOpening}
-            className="inline-flex items-center gap-1.5 px-3 py-2 font-mono text-xs text-[#989DA8] hover:text-[#F5F5F0] transition-colors cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-2.5 py-2 font-mono text-xs text-[#989DA8] hover:text-[#F5F5F0] transition-colors cursor-pointer"
           >
             <Play className="h-3 w-3 text-[#FF2E36]" aria-hidden="true" />
-            <span>Replay 3D F1 Intro</span>
+            <span>Replay Aperture</span>
           </button>
         </motion.div>
       </div>

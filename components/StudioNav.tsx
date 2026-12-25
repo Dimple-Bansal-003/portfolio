@@ -145,8 +145,8 @@ export function StudioNav({
           <button
             type="button"
             onClick={onReplayIntro}
-            title="Replay 3D F1 Intro"
-            aria-label="Replay 3D F1 intro"
+            title="Replay 3D Spatial Opening"
+            aria-label="Replay 3D spatial opening"
             className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/12 bg-[#111319] text-[#989DA8] hover:border-white/30 hover:text-[#F5F5F0] transition-colors cursor-pointer"
           >
             <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
@@ -187,7 +187,7 @@ export function StudioNav({
           <button
             type="button"
             onClick={onReplayIntro}
-            aria-label="Replay 3D F1 intro"
+            aria-label="Replay 3D spatial opening"
             className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-white/12 bg-[#111319] text-[#989DA8]"
           >
             <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
